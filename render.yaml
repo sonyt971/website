@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: reelfetch
+    runtime: docker
+    plan: free
+    autoDeploy: true
+    healthCheckPath: /api/health
+    envVars:
+      - key: PORT
+        value: "10000"
+      - key: MAX_JOB_AGE_SECONDS
+        value: "3600"
